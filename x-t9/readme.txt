@@ -2,7 +2,7 @@
 Contributors: kurudrive,vektor-inc,una9,sysbird,mtdkei,yukinobu
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.43.0
+Stable tag: 1.44.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,6 +12,10 @@ The X-T9 is designed on the premise of full site editing function, and the user 
 GitHub : https://github.com/vektor-inc/x-t9
 
 == Changelog ==
+
+= 1.44.0 =
+[ New Feature ] Added a text shadow preset ( Readability ) that keeps text legible over photos by automatically using a white or black shadow depending on the text color (WordPress 7.2 or later)
+[ Spec Change ][ Separator Block ] Changed the default appearance of the Wide Line style to a 1px line in the Border Normal color when no color is selected
 
 = 1.43.0 =
 [ Spec Change ] Updated the PHP version requirement to 8.2 or higher and tested up to WordPress 7.2 (Requires PHP: 7.4 → 8.2, Tested up to: 7.0 → 7.2)
